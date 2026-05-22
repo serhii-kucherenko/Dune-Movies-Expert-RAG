@@ -1,0 +1,15 @@
+[project]
+name = "dune-rag"
+version = "0.1.0"
+description = "RAG chatbot that answers questions from Dune movie scripts"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "requests>=2.32.0",
+    "langchain>=1.3.1",
+    "langchain-openai>=1.2.2",
+    "langchain-qdrant>=1.1.0",
+    "langchain-text-splitters>=1.1.2",
+    "qdrant-client>=1.18.0",
+]
